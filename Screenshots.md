@@ -1,0 +1,2 @@
+![list](https://github.com/DomikoX/Exercise4_listView/blob/master/Screenshots/Screenshot_1505132215.png)
+![blackBerry](https://github.com/DomikoX/Exercise4_listView/blob/master/Screenshots/Screenshot_1505132218.png)![WebOs](https://github.com/DomikoX/Exercise4_listView/blob/master/Screenshots/Screenshot_1505132226.png)
